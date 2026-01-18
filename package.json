@@ -1,0 +1,22 @@
+{
+  "name": "rebel-throne-contracts",
+  "version": "1.0.0",
+  "description": "RebelThrone - A competitive throne-claiming game built with Diamond proxy pattern (EIP-2535)",
+  "keywords": [
+    "solidity",
+    "bsc",
+    "diamond-pattern",
+    "eip-2535",
+    "defi",
+    "game"
+  ],
+  "author": "RebelThrone Team",
+  "license": "MIT",
+  "dependencies": {
+    "@chainlink/contracts": "^1.5.0",
+    "@openzeppelin/contracts": "^5.4.0"
+  },
+  "devDependencies": {
+    "hardhat": "^3.1.3"
+  }
+}

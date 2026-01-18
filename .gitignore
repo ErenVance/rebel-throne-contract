@@ -1,0 +1,39 @@
+# OS files
+.DS_Store
+
+# Environment variables (deprecated - use hardhat-keystore instead)
+.env
+.env.local
+.env.*.local
+
+# Node modules
+/node_modules
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+
+# Hardhat coverage reports
+/coverage
+docs
+
+# Foundry build output
+out/
+
+# Local deployment artifacts (auto-generated, different per machine)
+ignition/deployments/chain-31337/
+deployed-addresses-local.json
+
+# Supabase local
+supabase/

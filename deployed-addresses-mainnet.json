@@ -1,0 +1,51 @@
+{
+  "network": "bscMainnet",
+  "chainId": 56,
+  "deployedAt": "2026-01-17T00:00:00.000Z",
+  "updatedAt": "2026-01-18T00:00:00.000Z",
+  "contracts": {
+    "Diamond": "0xe60CEE080D85AB428dd12AFfc07CddC8c8b94c35",
+    "DiamondCutFacet": "0x28E9bC9cf1EEade5eBCC7A1F67BD010e1A69fc48",
+    "DiamondLoupeFacet": "0x2cA89d7D6FCEE8F518cf6Cf0B6944c50D205C1a5",
+    "OwnershipFacet": "0x8Fe4445248a251a1436c96d966E3a0f9083Dc106",
+    "AdminFacet": "0xb6b667bf4865a55fb109e296ba8368e849b8f7c3",
+    "GameFacet": "0x373c6f951f805c8dc57afb69c310eb5c27f8a708",
+    "VRFFacet": "0x981Ff5edC0EDfC1a9143aE0319aF0956CEaD807d",
+    "VestingFacet": "0xb2f9A69ac6b9796B62fba6C3a97526b764C24079",
+    "ViewFacet": "0xedF5E29e853E5687797F2D4C36BB3f64B74B1F54",
+    "DiamondInit": "0x7D5C031eA9F4C46290d12830cf39B311ff858D08"
+  },
+  "token": {
+    "address": "0xd93f942bb30e986866c2e429569c313662697777",
+    "name": "$宁有种乎",
+    "symbol": "宁有种乎"
+  },
+  "vrfConfig": {
+    "coordinator": "0x9632ADE542f12114f5E5AD4d6F8e47fB993955da",
+    "subscriptionId": "117",
+    "keyHash": "0xcd65a78499993598be303c914c3e37b0103ead6b1f279d1dbfa0ef080e7141a4"
+  },
+  "gameConfig": {
+    "minPotThreshold": "1000 tokens",
+    "reignDuration": "3600 seconds (60 minutes)",
+    "vestingInterval": "86400 seconds (1 day)"
+  },
+  "upgradeHistory": [
+    {
+      "date": "2026-01-18",
+      "facet": "GameFacet",
+      "oldAddress": "0x3817F8A4518FF22d96DA2e9061A4824Cfdc25871",
+      "newAddress": "0x373c6f951f805c8dc57afb69c310eb5c27f8a708",
+      "txHash": "0x826432fdbbbe3e72c03019496637941fe0c5e1313859ef39aa0bd6fa9662ea2f",
+      "description": "BNB distribution changed from 100% to 50% for winner"
+    },
+    {
+      "date": "2026-01-18",
+      "facet": "AdminFacet",
+      "oldAddress": "0x51170DbC59D87a3B27DfDf72F14F666B42a02cC4",
+      "newAddress": "0xb6b667bf4865a55fb109e296ba8368e849b8f7c3",
+      "txHash": "0x78f081ee1bc9225254c44bfac57bdb7e85e4fb22ad71d11b4641124c41e67c21",
+      "description": "Allow minPotThreshold = 0 (game can start immediately)"
+    }
+  ]
+}
